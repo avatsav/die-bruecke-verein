@@ -20,8 +20,8 @@ export function getStaticPaths() {
         // [...blog] = "/sl/spletni-dnevnik" captures both language prefix and localized path
         // Creates URL: /sl/spletni-dnevnik ("spletni-dnevnik" = "blog" in Slovenian)
         {
-            params: { blog: "/sl/spletni-dnevnik" },
-            props: { lang: "sl" },
+            params: { blog: "/de/blog" },
+            props: { lang: "de" },
         },
     ];
 }
@@ -103,15 +103,6 @@ const authors = authorsRaw.map((a) => ({
                                     </p>
 
                                     <div class="author">
-                                        <Image
-                                            src={author.data.image}
-                                            alt={author?.data?.name}
-                                            height={36}
-                                            width={36}
-                                            loading="lazy"
-                                            quality={"high"}
-                                            class="rounded-full"
-                                        />
                                         <div>
                                             <h3>{author?.data?.name}</h3>
                                             <p class="position">

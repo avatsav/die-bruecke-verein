@@ -10,8 +10,8 @@ const localeModules = import.meta.glob("/src/locales/**/*.json", {
  * Available languages with display names
  */
 export const languages = {
+    de: "Deutsch",
     en: "English",
-    sl: "Slovenian",
 };
 
 /**

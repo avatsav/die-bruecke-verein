@@ -15,13 +15,13 @@
             "selectLanguage": "Select Language"
         },
         "languages": {
-            "en": "English",
-            "sl": "Slovenian"
+            "de": "German",
+            "en": "English"
         }
     },
     "footer": {
-        "description": "Astro i18n Starter Kit",
-        "name": "Nik Klemenc",
+        "description": "Die Brücke e.V.",
+        "name": "Die Brücke",
         "copy": "Copyright",
         "made": "Made with {{what}}",
         "index": "Table of Contents"

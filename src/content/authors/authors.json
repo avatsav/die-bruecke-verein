@@ -1,11 +1,47 @@
 [
-    {
-        "id": "Nik Klemenc",
-        "name": "Nik Klemenc",
-        "image": "./user.png",
-        "position": {
-            "en": "UX/UI Designer & Front-End Developer",
-            "sl": "UX/UI Oblikovalec & Front-end Razvijalec"
-        }
+  {
+    "id": "Abhi",
+    "name": "Abhi",
+    "image": "./user.png",
+    "position": {
+      "en": "UX/UI Designer & Front-End Developer",
+      "de": "UX/UI Designer & Frontend-Entwickler"
     }
+  },
+  {
+    "id": "Konstantin",
+    "name": "Konstantin",
+    "image": "./user.png",
+    "position": {
+      "en": "UX/UI Designer & Front-End Developer",
+      "de": "UX/UI Designer & Frontend-Entwickler"
+    }
+  },
+  {
+    "id": "Nace",
+    "name": "Nace",
+    "image": "./user.png",
+    "position": {
+      "en": "UX/UI Designer & Front-End Developer",
+      "de": "UX/UI Designer & Frontend-Entwickler"
+    }
+  },
+  {
+    "id": "Simon",
+    "name": "Simon",
+    "image": "./user.png",
+    "position": {
+      "en": "UX/UI Designer & Front-End Developer",
+      "de": "UX/UI Designer & Frontend-Entwickler"
+    }
+  },
+  {
+    "id": "Saif",
+    "name": "Saif",
+    "image": "./user.png",
+    "position": {
+      "en": "UX/UI Designer & Front-End Developer",
+      "de": "UX/UI Designer & Frontend-Entwickler"
+    }
+  }
 ]

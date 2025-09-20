@@ -1,0 +1,37 @@
+{
+    "menu": {
+        "list": {
+            "home": "Startseite",
+            "about": "Über uns",
+            "pages": "Seiten",
+            "dynamicRouting": "Dynamische Routen",
+            "subpage-1": "Unterseite 1",
+            "subpage-2": "Unterseite 2",
+            "blog": "Blog",
+            "pagination": "Seitenumbruch",
+            "contact": "Kontakt"
+        },
+        "languagesText": {
+            "selectLanguage": "Sprache wählen"
+        },
+        "languages": {
+            "de": "Deutsch",
+            "en": "Englisch"
+        }
+    },
+    "footer": {
+        "description": "Die Brücke e.V.",
+        "name": "Die Brücke",
+        "copy": "Urheberrecht",
+        "made": "Erstellt mit {{what}}",
+        "index": "Inhalt"
+    },
+    "pageNotFound": {
+        "head": {
+            "title": "🔍 404",
+            "description": "Ups! Diese Seite ist nicht verfügbar"
+        },
+        "title": "🔍 404 - Ups! Diese Seite ist nicht verfügbar",
+        "link": "Zurück zur Startseite"
+    }
+}

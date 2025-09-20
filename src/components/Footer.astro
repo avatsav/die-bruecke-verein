@@ -5,7 +5,7 @@ import {
     useTranslations,
     useTranslatedPath,
 } from "@i18n/utils";
-import { Image } from "astro:assets";
+import {Image} from "astro:assets";
 import navigationData from "@data/navigationData";
 import logo from "@assets/logo.svg";
 
@@ -22,17 +22,10 @@ const currentYear = new Date().getFullYear();
     <div class="container">
         <div>
             <a
-                href={translatePath("/")}
-                aria-label={`${t("main.title")} - ${t("footer.backToHome")}`}
-                tabindex="0"
+                    href={translatePath("/")}
+                    aria-label={`${t("main.title")} - ${t("footer.backToHome")}`}
+                    tabindex="0"
             >
-                <Image
-                    src={logo}
-                    alt={t("main.title")}
-                    width={100}
-                    class="mb-3 mx-auto hover:opacity-50"
-                    loading="eager"
-                />
             </a>
             <p>{t("footer.description")}</p>
         </div>
@@ -44,15 +37,15 @@ const currentYear = new Date().getFullYear();
                     navigationData.map(
                         (entry: any) =>
                             entry.href && (
-                                <li>
-                                    <a
-                                        href={translatePath(entry.href)}
-                                        tabindex="0"
-                                        aria-label={t(entry.label)}
-                                    >
-                                        {t(entry.label)}
-                                    </a>
-                                </li>
+                                        <li>
+                                            <a
+                                                    href={translatePath(entry.href)}
+                                                    tabindex="0"
+                                                    aria-label={t(entry.label)}
+                                            >
+                                                {t(entry.label)}
+                                            </a>
+                                        </li>
                             )
                     )
                 }
@@ -61,17 +54,8 @@ const currentYear = new Date().getFullYear();
     </div>
 
     <div class="credit" role="complementary" aria-label="Site information">
-        <a
-            href="https://www.klemenc.si"
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label={`${t("footer.name")}`}
-            tabindex="0"
-            class="hover:opacity-50"
-        >
-            {t("footer.name")}
-        </a>
+        <span>{t("footer.name")}</span>
         <span> // &copy; {t("footer.copy")} {currentYear}</span>
-        <span> // {t("footer.made", { what: "Astro" })}</span>
+        <span> // {t("footer.made", {what: "Astro"})}</span>
     </div>
 </footer>

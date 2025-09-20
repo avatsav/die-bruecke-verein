@@ -1,0 +1,22 @@
+{
+    "head": {
+        "title": "Die Brücke — Integration durch Kultur und Kulinarik",
+        "description": "Ein gemeinnütziger Verein zur Förderung der Integration und des interkulturellen Verständnisses in Deutschland.",
+        "keywords": "Verein, Integration, Kultur, Kulinarik, interkulturell, Deutschland"
+    },
+    "title": "Die Brücke — Integration durch Kultur und Kulinarik",
+    "description": "Wir sind ein gemeinnütziger Verein. Unser Ziel ist es, die Integration von Menschen unterschiedlicher Herkunft zu fördern und das interkulturelle Verständnis in Deutschland zu stärken.",
+    "intro": "Wir schaffen Begegnungen über Kultur und Kulinarik – offen, respektvoll und ohne wirtschaftliche Zwecke.",
+    "features": [
+        {
+            "title": "Unser Zweck",
+            "list": [
+                { "p": "Regelmäßige Begegnungen und kulturelle Austauschveranstaltungen" },
+                { "p": "Gemeinsames Kochen und Vorstellen traditioneller Speisen verschiedener Länder" },
+                { "p": "Vermittlung von Wissen über Geschichte, Bedeutung und kulturelle Einbettung dieser Gerichte" },
+                { "p": "Förderung gegenseitigen Respekts und der Verständigung" },
+                { "p": "Der Verein ist selbstlos tätig; er verfolgt keine wirtschaftlichen Zwecke." }
+            ]
+        }
+    ]
+}
